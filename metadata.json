@@ -1,0 +1,8 @@
+
+{
+  "name": "Mega AI - Voice & Video Studio",
+  "description": "A cutting-edge AI creation platform powered by Gemini, featuring real-time text-to-speech, transcription, and Veo video generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
